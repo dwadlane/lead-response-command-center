@@ -1,0 +1,113 @@
+/* Gaps2Gains look: tokens follow the live gaps2gains.com palette.
+   Orange means a leak to fix. Green means the fix. */
+:root {
+  --radius: 1rem;
+  --ink: #16181d;
+  --soft: #4f5664;
+  --bg: #fbfaf7;
+  --line: #e8e4dc;
+  --tint: #f4f1ea;
+  --leak: #d9541a;
+  --fix: #0e7343;
+  --ok-bg: #e7f4ec;
+  --ok-ink: #0b3d25;
+  --grad: linear-gradient(90deg, #ef6c2f, #f2a03a 45%, #159a5b);
+
+  --background: var(--bg);
+  --foreground: var(--ink);
+  --card: #fff;
+  --card-foreground: var(--ink);
+  --popover: #fff;
+  --popover-foreground: var(--ink);
+  --primary: #0e7343;
+  --primary-foreground: #fff;
+  --secondary: var(--tint);
+  --secondary-foreground: var(--ink);
+  --muted: var(--tint);
+  --muted-foreground: var(--soft);
+  --accent: var(--tint);
+  --accent-foreground: var(--ink);
+  --destructive: var(--leak);
+  --border: var(--line);
+  --input: #cfc9bd;
+  --ring: #159a5b;
+  --chart-1: #ef6c2f;
+  --chart-2: #159a5b;
+  --chart-3: #f2a03a;
+  --chart-4: #4f5664;
+  --chart-5: #0e7343;
+
+  --sidebar: #fff;
+  --sidebar-foreground: var(--ink);
+  --sidebar-primary: var(--fix);
+  --sidebar-primary-foreground: #fff;
+  --sidebar-accent: var(--ok-bg);
+  --sidebar-accent-foreground: var(--ok-ink);
+  --sidebar-border: var(--line);
+  --sidebar-ring: var(--ring);
+}
+
+.dark {
+  --ink: #ecebe6;
+  --soft: #a9afba;
+  --bg: #121417;
+  --line: #2e333a;
+  --tint: #22262c;
+  --leak: #f07a45;
+  --fix: #4cc68a;
+  --ok-bg: #163223;
+  --ok-ink: #cfeedd;
+
+  --card: #1b1e23;
+  --popover: #1b1e23;
+  --primary: #168354;
+  --input: #444a53;
+  --sidebar: #1b1e23;
+  --sidebar-primary: #168354;
+}
+
+@theme inline {
+  --font-sans: 'Inter Variable', Inter, system-ui, sans-serif;
+  --font-heading: 'Inter Tight Variable', 'Inter Tight', 'Inter Variable', sans-serif;
+  --color-leak: var(--leak);
+  --color-fix: var(--fix);
+  --color-tint: var(--tint);
+  --color-ok-bg: var(--ok-bg);
+  --color-ok-ink: var(--ok-ink);
+
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}

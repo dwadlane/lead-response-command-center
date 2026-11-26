@@ -1,0 +1,76 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+@import '@fontsource-variable/inter';
+@import '@fontsource-variable/inter-tight';
+@import './theme.css';
+
+@custom-variant dark (&:is(.dark *));
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  html {
+    @apply overflow-x-hidden;
+    -webkit-font-smoothing: antialiased;
+  }
+  body {
+    @apply min-h-svh w-full bg-background font-sans text-foreground;
+    line-height: 1.6;
+  }
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-heading);
+    font-weight: 800;
+    letter-spacing: -0.03em;
+  }
+  body[data-scroll-locked] {
+    overflow: unset !important;
+  }
+  button:not(:disabled),
+  [role='button']:not(:disabled) {
+    cursor: pointer;
+  }
+  @media screen and (max-width: 767px) {
+    input,
+    select,
+    textarea {
+      font-size: 16px !important;
+    }
+  }
+  :focus-visible {
+    outline: 3px solid var(--fix);
+    outline-offset: 2px;
+  }
+}
+
+@layer components {
+  .headline-gradient {
+    background: var(--grad);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  .g2-card {
+    @apply rounded-2xl border border-border bg-card p-5 sm:p-6;
+  }
+  .g2-btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-[10px] px-6 py-3.5 font-bold text-white;
+    background: #0e7343;
+    transition: filter 0.15s;
+  }
+  .g2-btn:hover {
+    filter: brightness(1.1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
